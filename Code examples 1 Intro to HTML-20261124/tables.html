@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!-- Topic 1, Intro to HTML: tables.
+     table = the table, tr = a row, th = a header cell (bold, centred), td = a normal cell.
+     border="1" only shows the lines; later we draw borders with CSS. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tables</title>
+</head>
+
+<body>
+
+  <!-- ===== 1. A basic table: one header row, two rows ===== -->
+  <h1>Basic table</h1>
+  <table border="1">
+    <!-- caption = the title of the table -->
+    <caption>Characteristics with positive and negative sides</caption>
+    <tr>
+      <th>Negative</th>
+      <th>Characteristic</th>
+      <th>Positive</th>
+    </tr>
+    <tr>
+      <td>Sad</td>
+      <td>Mood</td>
+      <td>Happy</td>
+    </tr>
+    <tr>
+      <td>Failing</td>
+      <td>Grade</td>
+      <td>Passing</td>
+    </tr>
+  </table>
+
+
+  <!-- ===== 2. The same table in three parts: thead, tbody, tfoot ===== -->
+  <h1>Table with head, body and foot</h1>
+  <table border="1">
+    <caption>Characteristics with positive and negative sides</caption>
+    <thead>
+      <tr>
+        <th>Negative</th>
+        <th>Characteristic</th>
+        <th>Positive</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Sad</td>
+        <!-- th can also be the first cell of a row: a row title -->
+        <th>Mood</th>
+        <td>Happy</td>
+      </tr>
+      <tr>
+        <td>Failing</td>
+        <th>Grade</th>
+        <td>Passing</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <!-- colspan="3" = one cell, 3 columns wide -->
+        <td colspan="3">Footer</td>
+      </tr>
+    </tfoot>
+  </table>
+
+
+  <!-- ===== 3. colspan: a cell across columns ===== -->
+  <h1>colspan</h1>
+  <table border="1">
+    <tr>
+      <th>Column title 1</th>
+      <th>Column title 2</th>
+      <th>Column title 3</th>
+    </tr>
+    <tr>
+      <td>Description 1</td>
+      <td>Description 2</td>
+      <td>Description 3</td>
+    </tr>
+    <tr>
+      <td>Description again 1</td>
+      <td>Description again 2</td>
+      <td>Description again 3</td>
+    </tr>
+    <tr>
+      <td colspan="3">Description 4 (3 columns wide)</td>
+    </tr>
+  </table>
+
+
+  <!-- ===== 4. rowspan: a cell down over rows =====
+       Apple takes the first column in 3 rows,
+       so the next 2 rows have one cell less. -->
+  <h1>rowspan</h1>
+  <table border="1">
+    <caption>Fruits</caption>
+    <tr>
+      <th>Fruit</th>
+      <th>Colour</th>
+      <th>Country</th>
+    </tr>
+    <tr>
+      <td rowspan="3">Apple</td>
+      <td>Green</td>
+      <td>Greece</td>
+    </tr>
+    <tr>
+      <!-- no first cell here: Apple is still there -->
+      <td>Red</td>
+      <td>Spain</td>
+    </tr>
+    <tr>
+      <td>Yellow</td>
+      <td>Portugal</td>
+    </tr>
+  </table>
+
+
+  <!-- ===== 5. Both together: the answer to "Replicate this table"
+       (try exercises/replicate-table first, then compare) =====
+       Count first: 4 columns, 6 rows.
+       A merged cell takes the place of other cells: leave those cells out. -->
+  <h1>rowspan and colspan together</h1>
+  <table border="1">
+    <caption>Caption</caption>
+    <tr>
+      <td>Row 1 - Col 1</td>
+      <td>Row 1 - Col 2</td>
+      <td>Row 1 - Col 3</td>
+      <!-- 4 rows tall: the next 3 rows have no 4th cell -->
+      <td rowspan="4">Row 1, 2, 3 &amp; 4 - Col 4</td>
+    </tr>
+    <tr>
+      <td>Row 2 - Col 1</td>
+      <!-- 2 columns wide AND 3 rows tall -->
+      <td colspan="2" rowspan="3">Row 2, 3 &amp; 4 - Col 2 &amp; 3</td>
+    </tr>
+    <tr>
+      <td>Row 3 - Col 1</td>
+    </tr>
+    <tr>
+      <td>Row 4 - Col 1</td>
+    </tr>
+    <tr>
+      <td colspan="2">Row 5 - Col 1 &amp; 2</td>
+      <td colspan="2">Row 5 - Col 3 &amp; 4</td>
+    </tr>
+    <tr>
+      <td colspan="4">Row 6 - Col 1, 2, 3, 4</td>
+    </tr>
+  </table>
+
+</body>
+</html>

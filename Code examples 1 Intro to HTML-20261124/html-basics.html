@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<!-- Topic 1, Intro to HTML: everything we wrote in class, on one page.
+     Open it in the browser, then compare each part with the code below.
+     Tables are in tables.html. -->
+<html lang="en">
+<head>
+  <!-- head = information about the page, not shown on the page -->
+  <meta charset="utf-8">
+  <title>My first webpage</title>
+</head>
+
+<body>
+
+  <!-- ===== HEADINGS: h1 is the biggest and most important, h6 the smallest ===== -->
+  <h1 id="top">Heading 1</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+
+
+  <!-- ===== TEXT ===== -->
+  <h1>Text</h1>
+
+  <!-- p = a paragraph -->
+  <h2>Paragraph</h2>
+  <p>A programmer is a person who specializes in creating, designing, and writing instructions in the form of code or scripts that a computer can understand and execute. Programmers use various programming languages to develop software applications, websites, and other computer programs.</p>
+
+  <!-- i = italic, b = bold, em = emphasis (also italic, but means "important") -->
+  <p><i>Italic text</i></p>
+  <p><b>Bold text</b></p>
+  <p><em><b>You</b> have no conscience!</em> - cries the frustrated programmer.</p>
+
+  <!-- cite = the name of a source, q = a short quote (the browser adds the quotation marks) -->
+  <h2>Paragraph with a quote</h2>
+  <p>
+    <cite>Folk Wisdom</cite> says -
+    <q>if the <i>Admin</i> is at work at 9 AM, it means the server is down!</q>
+  </p>
+
+  <!-- br = a new line inside the same paragraph -->
+  <h2>Paragraph with a line break</h2>
+  <p>
+    <cite>Folk Wisdom</cite> says - <br>
+    <q>if the <i>Admin</i> is at work at 9 AM, it means the server is not working!</q>
+  </p>
+
+  <!-- pre = the text stays exactly as you typed it: spaces and new lines are kept -->
+  <h2>Pre-formatted text</h2>
+  <p>Average IT specialist's gross salary in Vilnius</p>
+  <pre>
+  Year:   2013  2014  2015  2016  2017  2018  2019  2020  2021  2022
+   EUR:    760   797   832   890   968  1000  1200  1400  1450  1500
+  </pre>
+
+  <!-- blockquote = a long quote, shown as an indented block -->
+  <h2>Long quote</h2>
+  <blockquote>
+    <p>Protect your keyboard - it's your communication organ with the outside world.</p>
+    <p>Why don't programmers like nature? It has too many bugs!</p>
+  </blockquote>
+
+  <!-- Special symbols: some characters are written as "entities": & + name + ;
+       &ge; = ≥   &pi; = π   &copy; = ©   &reg; = ®   &amp; = &   &nbsp; = a space that never breaks the line -->
+  <h2>Special symbols</h2>
+  <p>&ge; &pi; &copy; &reg; &amp; Table&nbsp;1</p>
+
+
+  <!-- ===== LISTS ===== -->
+  <h1>Lists</h1>
+
+  <!-- ul = unordered list (bullets), li = one list item.
+       A list inside a list goes INSIDE an <li>, after the text. -->
+  <h2>Bullet list</h2>
+  <ul>
+    <li>Item 1</li>
+    <li>Item 2
+      <ul>
+        <li>Additional item 1</li>
+        <li>Additional item 2</li>
+      </ul>
+    </li>
+    <li>Item 3</li>
+    <li>Item 4</li>
+  </ul>
+
+  <!-- ol = ordered list (numbers). You can mix: a numbered list inside a bullet list -->
+  <h2>Numbered list</h2>
+  <ol>
+    <li>Item 1</li>
+    <li>Item 2
+      <ol>
+        <li>Item 2.1</li>
+        <li>Item 2.2</li>
+      </ol>
+    </li>
+    <li>Item 3</li>
+  </ol>
+
+  <!-- dl = description list: dt = the term, dd = its description -->
+  <h2>Description list</h2>
+  <dl>
+    <dt>Vilnius Tech</dt>
+    <dd>Vilnius Gediminas Technical University</dd>
+    <dt>Programmer</dt>
+    <dd>someone who solves a problem in a way you don't understand.</dd>
+  </dl>
+
+
+  <!-- ===== LINKS ===== -->
+  <h1>Links</h1>
+
+  <!-- a = a link, href = where it goes. A website address starts with https:// -->
+  <p><a href="https://vilniustech.lt">Vilnius Tech</a></p>
+
+  <!-- target="_blank" = open the link in a new tab -->
+  <p><a href="https://basketnews.lt" target="_blank">Basketball portal (new tab)</a></p>
+
+  <!-- # + id = a link to a place on the same page (here: the first h1, id="top") -->
+  <p><a href="#top">Back to the top</a></p>
+
+
+  <!-- ===== IMAGES ===== -->
+  <h1>Images</h1>
+
+  <!-- img = an image. It has no closing tag.
+       src = the file (here: in the same folder), alt = what the picture shows -->
+  <img src="ball.png" alt="A basketball">
+
+  <!-- width and height change the size on the page (in pixels, without "px") -->
+  <img src="basketball.jpg" alt="Basketball game" width="300">
+
+  <!-- An image from the internet: src is the full address -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Basketball_Clipart.svg/2048px-Basketball_Clipart.svg.png" alt="Basketball clipart" width="100" height="100">
+
+  <!-- An image as a link: put the <img> inside an <a> -->
+  <p>
+    <a href="https://vilniustech.lt" target="_blank">
+      <img src="VILNIUS-TECH-LT.png" alt="VILNIUS TECH logo" width="200">
+    </a>
+  </p>
+
+
+  <!-- ===== A FIELD AND A BUTTON (more about these in topic 2: forms) ===== -->
+  <h1>Input and button</h1>
+  <p>
+    <input>
+    <button>Click</button>
+  </p>
+
+</body>
+</html>
